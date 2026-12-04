@@ -1,6 +1,6 @@
 /* TEAM */
 
-  Founder & Steward: Nikhil Nagpure
+  Founder & Steward: Nikhil
   Contact: hello@buildforgood.world
   GitHub: https://github.com/webuildforgood
 

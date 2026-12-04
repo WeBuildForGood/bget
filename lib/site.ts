@@ -16,7 +16,7 @@ export const SITE = {
   description:
     "Build For Good is a global, multidisciplinary community for turning meaningful problems into collective action. Exceptional people, across every field, building things that matter — together.",
   shortDescription: "A global community turning meaningful problems into collective action.",
-  founder: "Nikhil Nagpure",
+  founder: "Nikhil",
   locale: "en_US",
   github: "https://github.com/webuildforgood",
   email: "hello@buildforgood.world",

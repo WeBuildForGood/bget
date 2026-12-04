@@ -7,7 +7,7 @@ Repository: `WeBuildForGood/bget` · Canonical origin: **https://buildforgood.wo
 | Branch | Role | Host | Data | Who can reach it |
 |---|---|---|---|---|
 | `main` | Production | https://buildforgood.world (+ www) | D1 `buildforgood-prod` | Public site; `/admin` behind Access |
-| `staging` | Release candidate / soak | https://staging.buildforgood.world | D1 `buildforgood-staging` | Cloudflare Access — allow **nikhilnagpure203@gmail.com only** |
+| `staging` | Release candidate / soak | https://staging.buildforgood.world | D1 `buildforgood-staging` | Cloudflare Access — allow **the owner's email only** |
 | `dev` | Integration + local baseline | none (never deployed) | local miniflare D1 (`.wrangler/state`) | Maintainer laptop only |
 
 Promotion is always forward and always a merge commit (never squash, never cherry-pick):
@@ -63,7 +63,7 @@ Staging is deployed and **must not be reachable anonymously**. The API there is 
 
 1. Zero Trust → Access → Applications → **Add an application** → Self-hosted.
 2. Application domain: `staging.buildforgood.world` (include the whole hostname, not just `/admin`).
-3. Policy: **Allow** → Include → **Emails** → `nikhilnagpure203@gmail.com`. No other include rule.
+3. Policy: **Allow** → Include → **Emails** → the owner's email. No other include rule.
 4. Session duration: 24 hours.
 5. Optional for CI: create a service token `bget-ci`, add an **Allow → Service Token** rule, and store its Client ID / Secret as the two GitHub secrets above.
 6. Copy the application's **AUD** and set the Worker secrets (if/when the Worker verifies Access itself):
