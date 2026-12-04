@@ -7,7 +7,7 @@ import { pageMetadata, SITE } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "About",
   description:
-    "A global, multidisciplinary community turning meaningful problems into collective action. Founded by Nikhil Nagpure and built by everyone who contributes.",
+    "A global, multidisciplinary community turning meaningful problems into collective action. Founded by Nikhil and built by everyone who contributes.",
   path: "/about",
 });
 
@@ -33,7 +33,7 @@ export default function AboutPage() {
             path: "/about",
             name: `About ${SITE.name}`,
             description:
-              "A global network for turning meaningful problems into collective action, founded by Nikhil Nagpure.",
+              "A global network for turning meaningful problems into collective action, founded by Nikhil.",
             type: "AboutPage",
           }),
           breadcrumbLd([
@@ -45,7 +45,7 @@ export default function AboutPage() {
       <PageShell
         eyebrow="About"
         title={<>A global network turning<br />problems into action.</>}
-        lead="Build For Good is a multidisciplinary community of ambitious, curious, and compassionate builders who want to become more capable without becoming less human. Founded by Nikhil Nagpure. Built by everyone who contributes."
+        lead="Build For Good is a multidisciplinary community of ambitious, curious, and compassionate builders who want to become more capable without becoming less human. Founded by Nikhil. Built by everyone who contributes."
       >
         <Section eyebrow="What the name means" title="Build. Grow. Evolve. Together.">
           <div className="grid md:grid-cols-2 gap-px bg-foreground/10 border border-foreground/10">
@@ -86,9 +86,9 @@ export default function AboutPage() {
           <div className="grid lg:grid-cols-12 gap-12">
             <div className="lg:col-span-4">
               <div className="card-glow w-40 h-40 rounded-full border border-foreground/15 bg-foreground/[0.03] flex items-center justify-center">
-                <span className="font-display text-5xl">NN</span>
+                <span className="font-display text-5xl">N</span>
               </div>
-              <h3 className="mt-6 text-2xl font-display">Nikhil Nagpure</h3>
+              <h3 className="mt-6 text-2xl font-display">Nikhil</h3>
               <p className="mt-1 font-mono text-xs uppercase tracking-widest text-muted-foreground">
                 Founder &amp; Steward
               </p>

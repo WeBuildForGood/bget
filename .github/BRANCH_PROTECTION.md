@@ -104,7 +104,7 @@ To enforce **"only access to us selective people"** on the hosted staging enviro
 2. Add an **Access Policy**:
    * Action: **Allow**.
    * Rule configuration:
-     * **Include:** Emails / Email domain list (e.g., `shadownik.official@gmail.com`, `nikhilnagpure203@gmail.com`, or `@buildforgood.world`).
+     * **Include:** Emails / Email domain list (e.g., `shadownik.official@gmail.com`, or `@buildforgood.world`).
      * Optional: Add Service Token (e.g. `bget-ci`) if CI automated tests need access to `/api/health`.
 3. In `wrangler.toml`:
    * `[env.staging]` routes to `staging.buildforgood.world` with `workers_dev = false` so the public `workers.dev` origin cannot bypass the Access gate.
