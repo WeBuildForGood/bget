@@ -37,7 +37,7 @@ differentiator. It says exactly what you told me you're looking for.
 needs explaining in one sentence; see [PEOPLE.md](PEOPLE.md) §1):
 
 > A global network for turning meaningful problems into collective action.
-> Founded by Nikhil Nagpure. Built with everyone who contributes.
+> Founded by Nikhil. Built with everyone who contributes.
 
 It doesn't replace the tagline; it answers *"what is this?"* for someone who
 has never heard of BGET.

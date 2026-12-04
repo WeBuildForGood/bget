@@ -8,7 +8,7 @@
 ## 1. The positioning line
 
 > **BGET — a global network for turning meaningful problems into collective
-> action. Founded by Nikhil Nagpure. Built with everyone who contributes.**
+> action. Founded by Nikhil. Built with everyone who contributes.**
 
 One sentence, both truths: a real person had the courage to start this, and it
 does not belong to him. Use it in READMEs, profiles, and partner outreach

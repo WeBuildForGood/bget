@@ -9,7 +9,7 @@ import { pageMetadata, SITE } from "@/lib/site";
 export const metadata: Metadata = pageMetadata({
   title: "Founders",
   description:
-    "The people who started Build For Good — and the roles still open. Founded by Nikhil Nagpure. No invented team, no borrowed titles.",
+    "The people who started Build For Good — and the roles still open. Founded by Nikhil. No invented team, no borrowed titles.",
   path: "/founders",
 });
 
@@ -30,7 +30,7 @@ const founderLd = {
 const roles = [
   {
     title: "Founder",
-    holder: "Nikhil Nagpure",
+    holder: "Nikhil",
     open: false,
     owns: "The culture, the long view, and the promise that every submission gets a human answer.",
     accountable:
@@ -71,7 +71,7 @@ export default function FoundersPage() {
             path: "/founders",
             name: `Founders — ${SITE.name}`,
             description:
-              "The people who started Build For Good — and the roles still open. Founded by Nikhil Nagpure.",
+              "The people who started Build For Good — and the roles still open. Founded by Nikhil.",
             type: "AboutPage",
           }),
           founderLd,
@@ -88,17 +88,17 @@ export default function FoundersPage() {
       >
         <Section
           eyebrow="Founder & Steward"
-          title="Nikhil Nagpure"
+          title="Nikhil"
         >
           <div className="grid lg:grid-cols-12 gap-12 lg:gap-16 items-start">
             <Reveal y={24} className="lg:col-span-4">
               <div className="lg:sticky lg:top-28">
                 <div className="card-glow grid-lines relative aspect-[4/5] w-full max-w-xs rounded-lg border border-foreground/15 bg-foreground/[0.03] flex items-center justify-center overflow-hidden">
                   <div className="aurora pointer-events-none absolute inset-0" aria-hidden="true" />
-                  <span className="relative font-display text-7xl text-foreground">NN</span>
+                  <span className="relative font-display text-7xl text-foreground">N</span>
                 </div>
                 <p className="mt-4 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">
-                  Nikhil Nagpure — Founder &amp; Steward
+                  Nikhil — Founder &amp; Steward
                 </p>
               </div>
             </Reveal>
