@@ -232,7 +232,7 @@ export function renderProject(project) {
 <meta name="twitter:image" content="${escapeHtml(coverImage)}" />
 <meta name="twitter:image:alt" content="${escapeHtml(title)}" />
 
-<meta name="linkedin:owner" content="Nikhil Nagpure" />
+<meta name="linkedin:owner" content="Nikhil" />
 <meta name="linkedin:owner:type" content="person" />
 <meta name="pin:media" content="${escapeHtml(coverImage)}" />
 <meta name="pin:url" content="${escapeHtml(canonical)}" />

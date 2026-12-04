@@ -128,7 +128,7 @@ export default function RootLayout({
       <head>
         {/* Preload hero poster for LCP on landing */}
         <link rel="preload" as="image" href="/images/hero-poster.webp" fetchPriority="high" />
-        <meta name="linkedin:owner" content="Nikhil Nagpure" />
+        <meta name="linkedin:owner" content="Nikhil" />
         <meta name="linkedin:owner:type" content="Person" />
       </head>
       <body
