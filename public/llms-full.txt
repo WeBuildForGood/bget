@@ -6,7 +6,7 @@ This file is a plain-text consolidation of the public Build For Good website for
 LLM ingestion. Canonical origin: https://buildforgood.world
 
 Motto: Build. Grow. Evolve. Together.
-Founder & Steward: Nikhil Nagpure.
+Founder & Steward: Nikhil.
 Contact: hello@buildforgood.world
 GitHub: https://github.com/webuildforgood
 
@@ -222,7 +222,7 @@ One person started Build For Good; it is not meant to stay one person's work.
 Titles describe accountability, not status. Where a role has no holder, that is
 stated plainly — an honest gap beats a borrowed name.
 
-- Founder — Nikhil Nagpure (filled). Owns the culture, the long view, and the
+- Founder — Nikhil (filled). Owns the culture, the long view, and the
   promise that every submission gets a human answer. Accountable for staying
   small enough to stay honest and for setting no direction alone.
 - Stewards (open) — moderation, onboarding, hosting and mentoring. Earned,
@@ -241,7 +241,7 @@ Full founders page: https://buildforgood.world/founders
 
 ## About
 
-A global network turning problems into action, founded by Nikhil Nagpure and
+A global network turning problems into action, founded by Nikhil and
 built by everyone who contributes. The image the community presents is honest:
 no invented team, no borrowed titles — an honest "nobody yet" beats a grid of
 stock smiles.

@@ -22,7 +22,7 @@
     </g>
     <circle cx="240" cy="212" r="74" stroke="url(#pline)" stroke-width="1.4" fill="none" stroke-opacity="0.7"/>
     <circle cx="240" cy="212" r="52" fill="#eca8d6" fill-opacity="0.07"/>
-    <text x="240" y="236" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#f3eef2" letter-spacing="2">NN</text>
+    <text x="240" y="236" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#f3eef2" letter-spacing="2">N</text>
     <path d="M120 344 C160 316 200 336 240 336 C280 336 320 316 360 344" stroke="url(#pline)" stroke-width="1.2" fill="none" stroke-opacity="0.5"/>
     <circle cx="120" cy="344" r="3" fill="#eca8d6"/>
     <circle cx="240" cy="336" r="3.5" fill="#a78bfa"/>
